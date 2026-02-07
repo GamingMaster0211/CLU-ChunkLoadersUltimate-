@@ -1,0 +1,9 @@
+name: ChunkLoadersUltimate
+version: 5.7
+main: me.GamingMaster0211.ChunkLoadersUltimate.CLUMain
+api-version: 1.16
+
+commands:
+  chunkloadersultimate:
+    aliases: [clu]
+    description: Manage chunk loader blocks.

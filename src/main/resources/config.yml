@@ -1,0 +1,11 @@
+# CHUNKLOADERSULTIMATE CONFIGURATION FILE.
+
+chunkloader-price:
+  item: DIAMOND # ANY VALID MINECRAFT ITEM
+  amount: 3     # MUST BE POSITIVE
+
+# STORED CHUNKS WITH THEIR STATUS. (true = on, false = off)
+
+chunkloaders:
+
+# EXAMPLE: "world,0,0": true
